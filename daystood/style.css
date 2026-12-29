@@ -1,0 +1,7 @@
+:root{--paper:#edf2ea;--sheet:#f8fbf6;--ink:#13241c;--faded:#4f6358;--ruling:#c3d2c4}
+@media(prefers-color-scheme:dark){:root{--paper:#0d1411;--sheet:#16201b;--ink:#e4ede6;--faded:#9db1a5;--ruling:#2b3a32}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 -apple-system,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 24px 72px}h1,h2{font-family:ui-serif,"New York",Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(34px,7vw,52px);margin:0 0 16px}h2{font-size:23px;margin:40px 0 8px;padding-top:16px;border-top:2px solid var(--ink)}
+p,li{max-width:62ch}.lede{font-size:20px;color:var(--faded)}a{color:inherit;text-underline-offset:3px}ul{padding-left:20px}li{margin:6px 0}
+img{display:block;max-width:300px;width:100%;height:auto;border-radius:28px;border:1px solid var(--ruling);margin:32px 0}footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--ruling);color:var(--faded);font-size:15px}
