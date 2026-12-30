@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slowlens: speed camera alerts for iPhone</title>
+<meta name="description" content="A voice tells you before a speed or red light camera. The camera list is on your phone, so it works with no signal.">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e0f11;color:#f6f6f1;font:18px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1,h2{font-stretch:condensed;font-family:"SF Compact Display","Helvetica Neue","Arial Narrow",Arial,sans-serif;font-weight:800;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,9vw,4.2rem);letter-spacing:-.02em}
+h2{font-size:1.55rem;margin-top:2.4rem}
+a{color:#c9f229}
+.dim{color:#adb1b8}
+.sign{display:inline-block;background:#c9f229;color:#0e0f11;padding:.35em .7em;border-radius:.4em;font-weight:800;text-decoration:none}
+.say{background:#c9f229;color:#0e0f11;border-radius:1rem;padding:1.2rem 1.4rem;font-weight:800;font-size:1.5rem;line-height:1.2;margin:2rem 0}
+ul,ol{padding-left:1.2rem}
+li{margin:.45rem 0}
+nav{display:flex;gap:1.4rem;margin-top:3rem;padding-top:1.2rem;border-top:4px solid #c9f229;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<main>
+<h1>Know before the camera.</h1>
+<p>Slowlens is an iPhone app that tells you out loud before you reach a speed camera or a red light camera in the United States.</p>
+<div class="say">&ldquo;Speed camera in 800 feet. Limit 35.&rdquo;</div>
+<ul>
+<li>More than 5,300 camera locations in 25 states and Washington, DC, almost half of them in New York City. The list is on your phone and works with no signal.</li>
+<li>It knows which way traffic flows past most cameras, so it skips the ones that watch the other side of the road. Where the direction is not known, it warns you both ways. A camera beside or below a highway can set it off there.</li>
+<li>About 15 seconds of notice, in town and on the highway, over your music, with the phone locked.</li>
+<li>It can start by itself when your phone connects to your car.</li>
+<li>After each drive you see the listed cameras that watch your side of the road, how early you were warned, and your speed there.</li>
+<li>No account, no ads, no tracking. We never see your position.</li>
+</ul>
+<h2>Price</h2>
+<p>The full map and list with its updates, practice warnings, all your drive reports, and 3 drives with warnings in total are free. A drive only counts if you heard a warning. After those 3, starting a drive needs Pro. A drive that has started keeps its warnings to the end.</p>
+<p>Pro is a yearly plan or one payment. For new subscribers the yearly plan starts with one month free. It renews until you cancel it in your Apple Account settings. Your price is shown under In-App Purchases on the App Store page and in the app before you pay.</p>
+<h2>Before you rely on it</h2>
+<p class="dim">Look at your own roads on the map before you pay. Almost half of the list is New York City. Nine of the 25 states have fewer than 20 cameras, among them Rhode Island, Connecticut, Tennessee and Louisiana. It is also thin in Georgia, Florida and on Long Island. Many cameras are missing in Montgomery County (Maryland), Arlington (Virginia) and Albuquerque: their current lists may not be used in an app like this. Cities add and move cameras, and no list is ever complete.</p>
+<p class="dim">Slowlens does not warn about police, radar, mobile camera vans, or stop sign, bus lane and truck cameras. Slowlens reminds you to check your speed. It is not permission to speed. Always follow the signs, and leave the phone alone while you drive.</p>
+<h2 id="data">Camera data</h2>
+<p class="dim">Contains data from &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors and from public city, county and state records. The combined <a href="cameras.json">camera list</a> is free to use under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. City and state records come first, then OpenStreetMap, with doubles removed. No agency runs or endorses Slowlens.</p>
+<h3>All sources</h3>
+<ul class="dim">
+<!-- sources -->
+<li><a href="https://data.cityofnewyork.us/d/pvqr-7yc4">New York City Open Data: Parking and camera tickets, fiscal year 2027, and Centerline</a>: 2,527 cameras. NYC Open Data terms, free reuse.<br>New York City publishes no camera list. We work out these locations from its public ticket records.</li>
+<li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors, through the Overpass API</a>: 1,072 cameras. ODbL 1.0. <a href="https://opendatacommons.org/licenses/odbl/1-0/">Terms</a>.</li>
+<li><a href="https://data.cityofchicago.org/d/4i42-qv3h">City of Chicago Data Portal: speed and red light camera locations</a>: 472 cameras. City of Chicago Data Terms of Use. <a href="https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html">Terms</a>.<br>This site provides applications using data that has been modified for use from its original source, www.cityofchicago.org, the official website of the City of Chicago. The City of Chicago makes no claims as to the content, accuracy, timeliness, or completeness of any of the data provided at this site. The data provided at this site is subject to change at any time. It is understood that the data provided at this site is being used at one’s own risk.</li>
+<li><a href="https://data.baltimorecity.gov/datasets/6c9b08a2bb6c40df94e4dec6f2e02cd8_0">City of Baltimore, Department of Transportation: automated enforcement cameras on Open Baltimore</a>: 294 cameras. Open license under the City Code, Article 1, section 9-8. <a href="https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8">Terms</a>.</li>
+<li><a href="https://opendata.dc.gov/datasets/automated-safety-cameras">Open Data DC: Automated Safety Cameras</a>: 243 cameras. CC BY 4.0. <a href="https://creativecommons.org/licenses/by/4.0/">Terms</a>.<br>Changed for this list: merged with other sources, directions and road names added.</li>
+<li><a href="https://data.montgomerycountymd.gov/d/uv5p-zm58">Montgomery County, Maryland: automated speed and red light violations by site, as of the end of 2024</a>: 182 cameras. Public Domain. <a href="https://data.montgomerycountymd.gov/terms-of-use">Terms</a>.<br>The data made available here has been modified for use from its original source, which is Montgomery County, Maryland ("the County"). THE COUNTY MAKES NO REPRESENTATIONS OR WARRANTIES AS TO THE COMPLETENESS, ACCURACY, OR TIMELINESS OF ANY DATA. THE COUNTY EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. THE COUNTY MAKES NO REPRESENTATION OR WARRANTY AS TO THE WEBISTE OR APPLICATION USING DATA DRAWN FROM DATA.MONTGOMERYCOUNTYMD.GOV OR FOR THE USEFULNESS OR INTEGRITY OF THE WEB SITE OR APPLICATION. The data is subject to change and possible deletion, temporarily or permanently. It is understood that the information contained in the web feed is being used at one's own risk.</li>
+<li><a href="https://ladot.lacity.gov/speed-safety-system">LADOT Speed Safety System map</a>: 125 cameras. Public record. The agency states no license.</li>
+<li><a href="https://data-seattlecitygis.opendata.arcgis.com">City of Seattle, Seattle Department of Transportation: Automatic Traffic Safety Cameras</a>: 100 cameras. Free to use and share, provided as is. <a href="https://data.seattle.gov/stories/s/Terms-of-Use/6ukr-wvup/">Terms</a>.</li>
+<li><a href="https://philapark.org/red-light-cameras/">Philadelphia Parking Authority red light and speed camera lists</a>: 78 cameras. Facts from a public list. The agency states no license.</li>
+<li><a href="https://www.sanjoseca.gov">City of San Jose DOT camera layer</a>: 37 cameras. Public record. The agency states no license.</li>
+<li><a href="https://data.sf.gov/d/d5uh-bk84">DataSF: Automated Speed Enforcement Citations by the SFMTA</a>: 36 cameras. Public Domain Dedication and License. <a href="https://opendatacommons.org/licenses/pddl/1-0/">Terms</a>.</li>
+<li><a href="https://www.osceola.org">Osceola County, Florida school speed cameras</a>: 31 cameras. Public record. The agency states no license.</li>
+<li><a href="https://deldot.gov/Programs/red_light/">DelDOT Electronic Red Light Safety Program list</a>: 30 cameras. Facts from a public list. The agency states no license.</li>
+<li><a href="https://www.portland.gov/transportation/vision-zero/safety-cameras">PBOT speed and intersection safety cameras list</a>: 28 cameras. Facts from a public list. The agency states no license.</li>
+<li><a href="https://data.tacoma.gov">City of Tacoma Automated Enforcement Locations</a>: 22 cameras. City of Tacoma Open Data terms. <a href="https://data.tacoma.gov/pages/disclaimer">Terms</a>.<br>The information and data made available here has been modified for use from its original source, which is the City of Tacoma. The City of Tacoma makes no claims as to the completeness, accuracy, or timeliness of any information and data contained in this application; makes no representation of any kind, including, but not limited to, warranty of the accuracy or fitness for a particular use; nor are any such warranties to be implied or inferred with respect to the information or data furnished herein. The information and data is subject to change without notice. It is understood that the information and data contained in the web site is being used at user’s own risk.</li>
+<li><a href="https://www.lakelandgov.net">City of Lakeland, Florida red light cameras</a>: 19 cameras. Public record. The agency states no license.</li>
+<li><a href="https://www.longbeach.gov/speedsafetysystem">City of Long Beach Speed Safety System list</a>: 18 cameras. Facts from a public list. The agency states no license.</li>
+<li><a href="https://www.oaklandca.gov">OakDOT Speed Safety Camera Locations</a>: 18 cameras. Public record. The agency states no license.</li>
+<li><a href="https://bouldercolorado.gov">City of Boulder, Colorado red light cameras</a>: 13 cameras. CC0 1.0. <a href="https://bouldercolorado.gov/services/open-data">Terms</a>.</li>
+<li><a href="https://gis.iowadot.gov/portal/home/item.html?id=3354f5591389476f8fc1ad8045dbdc8e">Iowa Department of Transportation, Traffic Operations: approved automated traffic enforcement locations</a>: 10 cameras. CC BY 4.0. <a href="https://creativecommons.org/licenses/by/4.0/">Terms</a>.<br>Changed for this list: only fixed cameras, merged with other sources, directions and road names added.</li>
+<li><a href="https://www.coralgables.com">City of Coral Gables, Florida red light camera sensors</a>: 7 cameras. Public record, provided as is. The agency states no license.</li>
+<li><a href="https://www.malibucity.org/pchsafety">City of Malibu PCH safety page</a>: 4 cameras. Facts from a public list. The agency states no license.</li>
+<li><a href="https://www.sfmta.com/projects/speed-safety-cameras">SFMTA Speed Safety Cameras list, for The Embarcadero</a>: 1 camera. Facts from a public list. The agency states no license.</li>
+<!-- end of sources -->
+</ul>
+<nav><a href="index.html">Slowlens</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a><a href="cameras.json">Camera list</a></nav>
+</main>
+</body>
+</html>
