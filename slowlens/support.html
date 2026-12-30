@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slowlens help</title>
+<meta name="description" content="Help with sound, starting by itself, missing cameras and purchases.">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e0f11;color:#f6f6f1;font:18px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1,h2{font-stretch:condensed;font-family:"SF Compact Display","Helvetica Neue","Arial Narrow",Arial,sans-serif;font-weight:800;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,9vw,4.2rem);letter-spacing:-.02em}
+h2{font-size:1.55rem;margin-top:2.4rem}
+a{color:#c9f229}
+.dim{color:#adb1b8}
+.sign{display:inline-block;background:#c9f229;color:#0e0f11;padding:.35em .7em;border-radius:.4em;font-weight:800;text-decoration:none}
+.say{background:#c9f229;color:#0e0f11;border-radius:1rem;padding:1.2rem 1.4rem;font-weight:800;font-size:1.5rem;line-height:1.2;margin:2rem 0}
+ul,ol{padding-left:1.2rem}
+li{margin:.45rem 0}
+nav{display:flex;gap:1.4rem;margin-top:3rem;padding-top:1.2rem;border-top:4px solid #c9f229;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<main>
+<h1>Help</h1>
+<h2>I do not hear warnings</h2>
+<ol>
+<li>In Slowlens, open Settings and tap Play a test warning.</li>
+<li>Turn the volume up while it plays. In a car, the media volume counts, not the ringer.</li>
+<li>If the car is on FM radio, switch it to Bluetooth or CarPlay. A car on the radio does not play sound from your phone.</li>
+<li>If Slowlens says that the last sound did not play, a phone call or another app was holding the sound. It tries once more two seconds later. If that fails too, the card on the Lock Screen says so. The report after the drive marks every warning that made no sound, and such a warning does not use up a free drive.</li>
+</ol>
+<h2>Start by itself in my car</h2>
+<ol>
+<li>In Slowlens, open Settings, then Start by itself in your car. Allow location Always.</li>
+<li>On iOS 27: open the Shortcuts app, tap the plus button, then Automation. Pick CarPlay, or Bluetooth and then your car. Below it, search for Slowlens and tap Start Drive.</li>
+<li>On iOS 18 and 26: open the Shortcuts app, tap Automation, then New Automation or the plus button. Pick CarPlay, then Connects, or Bluetooth and your car. Choose Run Immediately, tap Next, search for Slowlens and pick Start Drive.</li>
+</ol>
+<h2>A camera is missing or wrong</h2>
+<p>The list comes from public records and OpenStreetMap. The quickest fix is to add or correct the camera on <a href="https://www.openstreetmap.org">OpenStreetMap</a>. It reaches Slowlens with the next list.</p>
+<p>In Baltimore, Chicago, Philadelphia, San Jose, Seattle and Washington, DC we use the city's own list instead of OpenStreetMap. In Long Beach, Los Angeles, Oakland and San Francisco we do that for speed cameras only. If a camera is missing or wrong there, write to us with the street and the cross street.</p>
+<h2>A camera on the map is not in my drive report</h2>
+<p>The report shows the listed cameras that watch your side of the road. It leaves out the ones that watch the other direction or a cross street, and the kind you switched off in Settings.</p>
+<h2>It warned me about a camera on another road</h2>
+<p>This can happen where one road runs right above or beside another, for example a highway over a city street, and for cameras whose direction nobody has recorded, about one in six. For those you are warned from both sides.</p>
+<h2>Does it use much battery?</h2>
+<p>A drive uses GPS, like any map app. Slowlens eases off when no camera is within six miles and the app is not in front, lets the screen sleep unless the phone is charging, and stops by itself about ten minutes after your phone disconnects from the car. A phone that stays connected stops after an hour without driving, and one that was never connected after half an hour. Then a voice or the Lock Screen tells you that Slowlens is off. You can also tap End drive at any time.</p>
+<h2>Cancel or restore</h2>
+<p>If you are in the free month, cancel at least a day before it ends and you pay nothing. The date is in Slowlens under Settings. If you pay once while you have the yearly plan, cancel that plan yourself, because paying once does not stop it.</p>
+<p>In Slowlens, open Settings and tap Manage or cancel the yearly plan. Or open Settings on your iPhone, tap your name, then Subscriptions. On a new phone, open Settings in Slowlens and tap Restore purchase. Apple handles refunds at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<h2>Write to us</h2>
+<p><a href="mailto:neil@pasricha.ai">neil@pasricha.ai</a></p>
+<nav><a href="index.html">Slowlens</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a><a href="cameras.json">Camera list</a></nav>
+</main>
+</body>
+</html>
